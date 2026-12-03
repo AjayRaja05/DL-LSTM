@@ -4,40 +4,40 @@
 To develop an LSTM-based model for recognizing the named entities in the text.
 
 ## Problem Statement and Dataset
+Named Entity Recognition (NER) is a fundamental task in Natural Language Processing (NLP) that involves identifying and classifying entities such as person names, organizations, locations, dates, and other predefined categories from unstructured text data. Traditional rule-based and statistical approaches often struggle with handling contextual dependencies and sequential information in sentences.
 
+The objective of this project is to develop a Deep Learning-based Named Entity Recognition model using Long Short-Term Memory (LSTM) networks. The model should be capable of learning contextual relationships within sequences of words and accurately predicting entity labels for each token in a sentence.
+
+The system will take annotated text data as input, preprocess it into suitable numerical representations (such as word embeddings), and train an LSTM model to perform sequence labeling. The performance of the model will be evaluated based on metrics such as accuracy, precision, recall, and F1-score.
+
+
+
+<img width="395" height="365" alt="1_N78Lm_Fn5LkF-G9Rb3PzMA" src="https://github.com/user-attachments/assets/b239a277-9fc7-483e-bbe6-3a108f630bfc" />
 
 ## DESIGN STEPS
-### STEP 1: 
+## STEP 1:
+Load data, create word/tag mappings, and group sentences.
 
-Write your own steps
+## STEP 2:
+Convert sentences to index sequences, pad to fixed length, and split into training/testing sets.
 
-### STEP 2: 
+## STEP 3:
+Define dataset and DataLoader for batching.
 
+## STEP 4:
+Build a bidirectional LSTM model for sequence tagging.
 
-
-### STEP 3: 
-
-
-
-### STEP 4: 
-
-
-
-### STEP 5: 
-
-
-
-### STEP 6: 
-
+## STEP 5:
+Train the model over multiple epochs, tracking loss.
 
 
 
 
 ## PROGRAM
 
-### Name:
+### Name: AJAYRAJA RATHINAM T
 
-### Register Number:
+### Register Number: 212224240006
 
 ```python
 import pandas as pd
@@ -287,10 +287,12 @@ for w_id, true_tag, pred_tag in zip(X_test[i], y_test[i], preds):
 
 ## Loss Vs Epoch Plot
 
-Include your plot here
+<img width="1077" height="838" alt="image" src="https://github.com/user-attachments/assets/46c8518e-d3ef-4fd2-97f3-4e4c95536dc1" />
+
 
 ### Sample Text Prediction
-Include your sample text prediction here
+<img width="471" height="641" alt="image" src="https://github.com/user-attachments/assets/451ac052-afac-46c3-8132-8adb3c51e93a" />
 
 ## RESULT
-Include your result here
+Thus, an LSTM-based model for recognizing the named entities in the text has been developed successfully.
+
